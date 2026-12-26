@@ -111,14 +111,17 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1798308856,
-        "narHash": "sha256-elh80mAIRS6DG1qMLrG20PwvqdMKmBC2gsoYeaAlNkc=",
-        "path": "/home/raptorjesus/dotfiles/secrets",
-        "type": "path"
+        "lastModified": 1798315218,
+        "narHash": "sha256-DWU6v7klH+XJfMKbk/sfwWjuSmKimwuO5J3/3KmIJMk=",
+        "ref": "refs/heads/main",
+        "rev": "90123012df6181f28f42b583a4408a1932d23deb",
+        "revCount": 3,
+        "type": "git",
+        "url": "ssh://git@github.com/RaptorJesus82/secret-nixos"
       },
       "original": {
-        "path": "/home/raptorjesus/dotfiles/secrets",
-        "type": "path"
+        "type": "git",
+        "url": "ssh://git@github.com/RaptorJesus82/secret-nixos"
       }
     },
     "sops-nix": {

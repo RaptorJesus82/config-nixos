@@ -30,7 +30,7 @@
     };
 
     secrets = {
-      url = "path:/home/raptorjesus/dotfiles/secrets";
+      url = "git+ssh://git@github.com/RaptorJesus82/secret-nixos";
       flake = false;
     };
   };
