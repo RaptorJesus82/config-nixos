@@ -4,6 +4,7 @@
   imports = [
     ./niri.nix
     ./noctalia.nix
+    ./sops.nix
   ];
 
   nixpkgs.config.allowUnfree = true;
@@ -36,11 +37,9 @@
   
   programs.git = {
     enable = true;
+    includes = [ { path = config.sops.templates."git-identity".path; } ];
     settings = {
-      user = {
-        name = "RaptorJesus82";
-        email = "mbetous82@gmail.com";
-      };
+      init.defaultBranch = "main";
     };
   };
 

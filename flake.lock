@@ -111,11 +111,11 @@
     "secrets": {
       "flake": false,
       "locked": {
-        "lastModified": 1798315218,
-        "narHash": "sha256-DWU6v7klH+XJfMKbk/sfwWjuSmKimwuO5J3/3KmIJMk=",
+        "lastModified": 1798316046,
+        "narHash": "sha256-Ys0XfimSIE77DN89MDDs4EQof0YZRkVL840upQKTpig=",
         "ref": "refs/heads/main",
-        "rev": "90123012df6181f28f42b583a4408a1932d23deb",
-        "revCount": 3,
+        "rev": "4f13b3aa97f80e037a334a45e7385d5b42452075",
+        "revCount": 4,
         "type": "git",
         "url": "ssh://git@github.com/RaptorJesus82/secret-nixos"
       },
