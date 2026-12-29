@@ -67,8 +67,7 @@
     protontricks
     discord
     poptracker
-    #factorio
-    #factorio-space-age
+    factorio-space-age
     pkgs.pkgsRocm.blender
     qbittorrent
     steam-run
