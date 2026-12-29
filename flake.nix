@@ -36,7 +36,7 @@
   };
 
   outputs = { self, nixpkgs, ... }@inputs: {
-    nixosConfigurations.BobOmbBattlefied = nixpkgs.lib.nixosSystem {
+    nixosConfigurations.BobOmbBattlefield = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       modules = [
         ./hosts/BobOmbBattlefield.nix
