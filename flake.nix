@@ -39,8 +39,8 @@
     nixosConfigurations.BobOmbBattlefield = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       modules = [
-        ./hosts/BobOmbBattlefield.nix
-	./home/BobOmbBattlefield.nix
+        ./hosts/BobOmbBattlefield
+	./home/BobOmbBattlefield
         inputs.home-manager.nixosModules.home-manager
 	inputs.niri-nix.nixosModules.default
 	inputs.noctalia-greeter.nixosModules.default
