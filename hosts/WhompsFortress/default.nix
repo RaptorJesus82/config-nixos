@@ -9,9 +9,12 @@
     [
       ./hardware-configuration.nix
       ../common/core
+      
+      ./nvidia.nix
 
       ../common/optional/bluetooth_controller.nix
-      ./nvidia.nix
+      ../common/optional/steam.nix
+
     ];
   
   networking.hostName = "WhompsFortress"; # Define your hostname.
