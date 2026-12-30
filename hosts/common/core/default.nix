@@ -1,8 +1,6 @@
 { pkgs, ... }:
 {
   imports = [
-    ./bluetooth_controller.nix
-    ./steam.nix
     ./bootloader.nix
     ./sops.nix
   ];
