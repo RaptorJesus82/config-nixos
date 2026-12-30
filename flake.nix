@@ -50,8 +50,8 @@
     nixosConfigurations.WhompsFortress = nixpkgs.lib.nixosSystem {
       specialArgs = { inherit inputs; };
       modules = [
-        ./hosts/WhompsFortress.nix
-	./home/WhompsFortress.nix
+        ./hosts/WhompsFortress
+	./home/WhompsFortress
         inputs.home-manager.nixosModules.home-manager
 	inputs.niri-nix.nixosModules.default
 	inputs.noctalia-greeter.nixosModules.default
