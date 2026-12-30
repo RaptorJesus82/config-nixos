@@ -8,8 +8,10 @@
   imports =
     [
       ./hardware-configuration.nix
-      ../../modules/nixos/common
-      #../../modules/nixos/BobOmbBattlefied/file1.nix
+      ../common/core
+
+      ../common/optional/bluetooth_controller.nix
+      ../common/optional/steam.nix
     ];
   
   networking.hostName = "BobOmbBattlefield"; # Define your hostname.
