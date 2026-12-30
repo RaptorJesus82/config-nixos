@@ -8,8 +8,10 @@
   imports =
     [
       ./hardware-configuration.nix
-      ../../modules/nixos/common
-      ../../modules/nixos/WhompsFortress/nvidia.nix
+      ../common/core
+
+      ../common/optional/bluetooth_controller.nix
+      ./nvidia.nix
     ];
   
   networking.hostName = "WhompsFortress"; # Define your hostname.
